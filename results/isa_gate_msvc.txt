@@ -1,0 +1,11 @@
+=== ISA GATE v1.2 AUDIT: probit_q16_tu_msvc.asm ===
+Function                       |  Ins | Bytes | FP | FMA | DIV | CHK | ABI | EVEX | Gate
+probit_argmax_raw_q16          |   25 |    87 |  0 |   0 |   0 |   0 |   0 |    0 | PASS
+probit_argmax_scaled_i64       |   38 |   128 |  0 |   0 |   0 |   0 |   0 |    0 | PASS
+probit_binary_prob_q16         |   51 |   190 |  0 |   0 |   0 |   0 |   0 |    0 | PASS
+probit_exp_neg_q16             |   42 |   179 |  0 |   0 |   0 |   0 |   0 |    0 | PASS
+probit_kappa_q16               |   37 |   159 |  0 |   0 |   0 |   0 |   0 |    0 | PASS
+probit_multiclass_probs_q16    |  105 |   368 |  0 |   0 |   1 |   0 |   0 |    0 | BLOCK
+probit_multiclass_top1_q16     |   94 |   342 |  0 |   0 |   1 |   0 |   0 |    0 | BLOCK
+probit_sigmoid_q16             |   28 |   111 |  0 |   0 |   0 |   0 |   0 |    0 | PASS
+ISA_GATE_SUMMARY file=probit_q16_tu_msvc.asm funcs=8 pass=6 block=2 elapsed_ms=2.90

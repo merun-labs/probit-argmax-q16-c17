@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "probit-argmax-q16-c17: Argmax-Invariant Zero-FP Q16.16 MacKay Probit Calibration with Z3 Proofs (ZND-27)"
+message: "If you use this software or formal verification artifact, please cite it using these metadata."
+type: software
+authors:
+  - family-names: "Morbeck"
+    given-names: "R."
+    orcid: "https://orcid.org/0009-0009-8291-4263"
+    affiliation: "Merun Labs, Brasília, DF, Brazil"
+version: "1.0.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/merun-labs/probit-argmax-q16-c17"
+keywords:
+  - uncertainty calibration
+  - MacKay probit approximation
+  - argmax invariance
+  - fixed-point Q16.16
+  - Z3 formal verification
+  - ISO C17
+  - zero floating-point
+  - ISA gate

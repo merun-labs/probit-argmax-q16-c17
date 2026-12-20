@@ -1,0 +1,26 @@
+{
+  "title": "probit-argmax-q16-c17: Argmax-Invariant Zero-FP Q16.16 MacKay Probit Calibration with Z3 Proofs (ZND-27)",
+  "upload_type": "software",
+  "description": "Reproducible ISO C17 and Z3 5.5.0 formal verification artifact accompanying ZND-27 ('Argmax Invariance under Scalar Uncertainty Calibration: Formal Verification and Zero-FP Q16.16 MacKay Probit Implementation in ISO C17'). Proves exact top-1 argmax invariance for every positive scalar factor via Z3 (2 SAT + 4 UNSAT), audits 6,815,747 discrete Q16.16 LUT points exhaustively in 50-digit Decimal (<2.64 LSB max error, 2,570 B L1D footprint), enforces 0 FP/FMA/CHK/ABI/EVEX via ISA Gate v1.2 across MSVC 19.50 and GCC 15.2.0, and provides dual-silicon bare-metal ABBA benchmarks and bilingual twin PDFs (EN + PT-BR, CC BY 4.0).",
+  "creators": [
+    {
+      "name": "Morbeck, R.",
+      "affiliation": "Merun Labs, Brasília, DF, Brazil",
+      "orcid": "0009-0009-8291-4263"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "uncertainty calibration",
+    "MacKay probit scaling",
+    "argmax invariance",
+    "fixed-point Q16.16",
+    "Z3 formal verification",
+    "ISO C17",
+    "zero floating-point",
+    "expected calibration error",
+    "reproducibility"
+  ],
+  "version": "1.0.0",
+  "access_right": "open"
+}
